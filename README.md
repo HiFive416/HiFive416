@@ -5,7 +5,7 @@
 - 웹디자인 실무 경력 약 4년 (HTML · CSS · JavaScript 기반 웹 퍼블리싱 및 화면 구현 경험)
 - KDT 랭체인 기반 AI 과정 수료 (2026.12)
 
-📝 [기술 블로그](https://sdesign416.tistory.com/) · 💻 [포트폴리오](https://ohseungah2.github.io/HiFive416/)
+📝 [기술 블로그](https://sdesign416.tistory.com/) · 💻 [포트폴리오](https://hifive416.github.io/Portfolio/)
 
 ## 대표 프로젝트
 
@@ -28,17 +28,17 @@
 
 ## 개인 프로젝트
 
-[**Mini Projects**](https://github.com/OhSeungAh2/Mini-Projects) — 개인 학습 및 기술 실습을 위한 미니 프로젝트 모음
+[**Mini Projects**](https://github.com/HiFive416/Mini-Projects) — 개인 학습 및 기술 실습을 위한 미니 프로젝트 모음
 
 ## 학습 기록
 
 | 분야 | 학습 내용 | 저장소 |
 | --- | --- | --- |
 | Web Development | JavaScript, DOM, 이벤트, 비동기 처리 | [6_JavaScript](https://github.com/sdesign416/6_JavaScript) |
-| Computer Vision | 컴퓨터 비전 및 객체 탐지·영상처리 실습 | [KDT-OpenCV](https://github.com/OhSeungAh2/KDT-OpenCV) |
-| Deep Learning · NLP | 자연어 처리 및 딥러닝 수업자료·실습 코드 | [KDT-MLP](https://github.com/OhSeungAh2/KDT-MLP) |
-| Multimodal · Reinforcement Learning | 멀티모달 및 강화학습 수업자료·실습 코드 | [KDT-Multimodal](https://github.com/OhSeungAh2/KDT-Multimodal) |
-| LLM · AI Agent | LangChain 기반 RAG 및 AI Agent 실습 | [KDT-Agent](https://github.com/OhSeungAh2/KDT-Agent) |
+| Computer Vision | 컴퓨터 비전 및 객체 탐지·영상처리 실습 | [KDT-OpenCV](https://github.com/HiFive416/KDT-OpenCV) |
+| Deep Learning · NLP | 자연어 처리 및 딥러닝 수업자료·실습 코드 | [KDT-MLP](https://github.com/HiFive416/KDT-MLP) |
+| Multimodal · Reinforcement Learning | 멀티모달 및 강화학습 수업자료·실습 코드 | [KDT-Multimodal](https://github.com/HiFive416/KDT-Multimodal) |
+| LLM · AI Agent | LangChain 기반 RAG 및 AI Agent 실습 | [KDT-Agent](https://github.com/HiFive416/KDT-Agent) |
 
 ## 기술 스택
 
@@ -56,7 +56,7 @@
 ## GitHub Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake-dark.svg?v=gray-20261221">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg?v=gray-20261221">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg?v=gray-20261221">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HiFive416/HiFive416/output/github-contribution-grid-snake-dark.svg?v=gray-20261221">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HiFive416/HiFive416/output/github-contribution-grid-snake.svg?v=gray-20261221">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/HiFive416/HiFive416/output/github-contribution-grid-snake.svg?v=gray-20261221">
 </picture>
