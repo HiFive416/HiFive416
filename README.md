@@ -11,9 +11,9 @@
 
 | 프로젝트 | 설명 | 주요 담당 |
 | --- | --- | --- |
-| [**JJAIYA**](https://github.com/moon-light-6/JJAIYA) | 멀티 에이전트 협업 및 오류 검증 연구를 적용한 재무 분석 시스템 | 팀장, 공시 데이터 처리, 에이전트 실행·Guard 검증 UI 개발 |
-| [**forMate**](https://github.com/team-formate/for_mate) | AI 이미지 매칭 기반 실종 반려동물 찾기 플랫폼 | DINOv2 임베딩 적용 실험, 매칭 로직 개선, 프론트엔드 및 API 연동 |
-| [**Mollip (몰입)**](https://github.com/dagachi-team/Mollip) | 학습 시간 기록, 스터디 그룹 및 AI 학습 리포트 서비스 | 로그인·계정 인증, 휴면 계정 복구, 그룹 및 관리자 UI 구현 |
+| [**JJAIYA**](https://github.com/moon-light-6/JJAIYA) | 멀티 에이전트 협업 및 오류 검증 연구를 적용한 재무 분석 시스템 | 팀장, 멀티 에이전트 실험 및 결과 분석, 프론트엔드 개발 및 Guard 검증 시각화 |
+| [**forMate**](https://github.com/team-formate/for_mate) | AI 이미지 매칭 기반 실종 반려동물 찾기 플랫폼 | 프론트엔드 개발 총괄, 실종·발견 기능 및 이미지 매칭 로직 개발 |
+| [**Mollip (몰입)**](https://github.com/dagachi-team/Mollip) | 학습 시간 기록, 스터디 그룹 및 AI 학습 리포트 서비스 | 로그인·계정 인증, 휴면 계정 복구 및 이메일 발송, 일일 To-do 관리·AI 추천 연동, UI 개발 |
 
 ## 연구 및 팀 과제
 
