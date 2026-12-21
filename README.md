@@ -56,7 +56,7 @@
 ## GitHub Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake-dark.svg?v=gray-20261221">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg?v=gray-20261221">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/OhSeungAh2/OhSeungAh2/output/github-contribution-grid-snake.svg?v=gray-20261221">
 </picture>
