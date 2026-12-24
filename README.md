@@ -32,7 +32,6 @@
 
 | 분야 | 학습 내용 | 저장소 |
 | --- | --- | --- |
-| Web Development | JavaScript, DOM, 이벤트, 비동기 처리 | [6_JavaScript](https://github.com/sdesign416/6_JavaScript) |
 | Computer Vision | 컴퓨터 비전 및 객체 탐지·영상처리 실습 | [KDT-OpenCV](https://github.com/HiFive416/KDT-OpenCV) |
 | Deep Learning · NLP | 자연어 처리 및 딥러닝 수업자료·실습 코드 | [KDT-MLP](https://github.com/HiFive416/KDT-MLP) |
 | Multimodal · Reinforcement Learning | 멀티모달 및 강화학습 수업자료·실습 코드 | [KDT-Multimodal](https://github.com/HiFive416/KDT-Multimodal) |
