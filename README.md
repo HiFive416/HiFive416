@@ -23,8 +23,6 @@
 | [**Smart Face Camera**](https://github.com/team-formate/smart_face_camera) | OpenCV·CNN 전이학습 기반 실시간 얼굴 분류 및 AR 카메라 |
 | [**WebRTC**](https://github.com/dagachi-team/WebRTC) | WebRTC·Socket.IO 기반 1:1 화상 과외 플랫폼 |
 | [**XProject**](https://github.com/dagachi-team/XProject) | Socket.IO 기반 실시간 알림 및 게시판 웹 애플리케이션 |
-| [**SAI World**](https://github.com/moon-light-6/SAI_World) | 무인도 환경에서 LLM 에이전트의 협력·경쟁 행동을 관찰하는 시뮬레이션 연구 |
-| [**Deep Research**](https://github.com/moon-light-6/JaemuJepyoEYA) | RAG 기반 기업 재무제표 질의응답 연구 |
 
 ## 개인 프로젝트
 
